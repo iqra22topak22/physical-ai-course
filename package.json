@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "cd book_Ai && npm start",
-    "build": "cd book_Ai && npm run build",
+    "build": "cd book_Ai && npx docusaurus build",
     "install": "cd book_Ai && npm install"
   },
   "keywords": [],
