@@ -6,6 +6,7 @@
   "scripts": {
     "start": "cd book_Ai && npm start",
     "build": "cd book_Ai && npx docusaurus build",
+    "serve": "cd book_Ai && npx docusaurus serve",
     "install": "cd book_Ai && npm install"
   },
   "keywords": [],
